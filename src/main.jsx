@@ -173,12 +173,12 @@ function App() {
         <div className="hero-grid"/>
         <div className="hero-content">
           <motion.div className="availability" initial={{opacity:0,y:12}} animate={{opacity:1,y:0}} transition={{delay:.15}}><span className="availability-dot"/> OPEN TO SOFTWARE ENGINEERING OPPORTUNITIES</motion.div>
-          <motion.p className="hero-kicker" initial={{opacity:0}} animate={{opacity:1}} transition={{delay:.25}}>HELLO, I'M PIYUSH — A DEVELOPER WHO BUILDS WITH CURIOSITY.</motion.p>
+          <motion.p className="hero-kicker" initial={{opacity:0}} animate={{opacity:1}} transition={{delay:.25}}>HELLO, I'M PIYUSH - A DEVELOPER WHO BUILDS WITH CURIOSITY.</motion.p>
           <motion.h1 initial={{opacity:0,y:30}} animate={{opacity:1,y:0}} transition={{duration:.8,delay:.3}}>I build digital<br/><span>experiences</span><i> that matter.</i></motion.h1>
           <motion.p className="hero-desc" initial={{opacity:0,y:20}} animate={{opacity:1,y:0}} transition={{delay:.5}}>Full-stack developer exploring the intersection of thoughtful product engineering and applied AI. I turn ideas into useful, well-crafted software.</motion.p>
           <motion.div className="hero-actions" initial={{opacity:0}} animate={{opacity:1}} transition={{delay:.7}}>
             <a className="button button-primary" href="#work">Explore my work <ArrowUpRight size={17}/></a>
-            <a className="button button-ghost" href={PROFILE.resume} target="_blank" rel="noreferrer"><FileText size={16}/> View résumé</a>
+            <a className="button button-ghost" href={PROFILE.resume} target="_blank" rel="noreferrer"><FileText size={16}/> View resume</a>
           </motion.div>
           <motion.div className="hero-meta" initial={{opacity:0}} animate={{opacity:1}} transition={{delay:.9}}>
             <span><MapPin size={14}/>{PROFILE.location}</span><span className="meta-separator">/</span><span>REACT · NODE · PYTHON · AI</span>
