@@ -16,7 +16,7 @@ const PROFILE = {
   location: "Palampur, Himachal Pradesh, India",
   github: "https://github.com/zirea3l",
   linkedin: "https://www.linkedin.com/in/piyush-sharma-zirea3l/",
-  resume: "/Piyush-Sharma-Resume.pdf"
+  resume: "/Piyush Sharma.pdf"
 };
 
 const projects = [
